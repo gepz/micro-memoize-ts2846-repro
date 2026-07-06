@@ -1,0 +1,21 @@
+{
+  "name": "micro-memoize-ts2846-repro",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Reproduction for planttheidea/micro-memoize#156 (TS2846 under skipLibCheck: false)",
+  "scripts": {
+    "check": "tsc -p tsconfig.json",
+    "check:skiplibcheck": "tsc -p tsconfig.json --skipLibCheck",
+    "apply-fix": "bash patches/apply-fix.sh",
+    "apply-import-type-variant": "bash patches/apply-import-type-variant.sh",
+    "restore": "bash patches/restore.sh",
+    "check:nodenext": "tsc -p tsconfig.nodenext.json"
+  },
+  "dependencies": {
+    "micro-memoize": "5.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.0.10",
+    "typescript": "5.9.3"
+  }
+}
